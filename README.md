@@ -14,6 +14,13 @@ npm.cmd run dev
 
 Öffne http://127.0.0.1:5174 (Würfelwerk nutzt 5173, beide laufen also parallel).
 
+## Online nutzen
+
+- Editor: https://alexseiff.github.io/kartenwerk/
+- Quellcode: https://github.com/AlexSeiff/kartenwerk
+
+Jeder Push auf `main` testet, baut und veröffentlicht die App über `.github/workflows/pages.yml` (Settings → Pages → GitHub Actions). Die Online-Version speichert ihre Karte getrennt von localhost im jeweiligen Browser.
+
 ## Funktionen
 
 - **Rasterkarte** von 4 × 4 bis 60 × 60 Feldern, 1 Feld = 1,5 m. Vorlage „Würfelwerk-Kampfkarte“ mit genau 12 × 10 Feldern.
@@ -67,7 +74,7 @@ npm.cmd run preview
 
 Die Tests prüfen die Bearbeitungsfunktionen (Malen, Füllen, Räume, Objekte, Größe ändern), den Rückgängig-Verlauf, das Projektformat und das Einbauen in Würfelwerk-Spielstände. Build führt zusätzlich die TypeScript-Prüfung aus.
 
-GitHub Actions prüft jeden Push auf `main` und jeden Pull Request (`.github/workflows/ci.yml`). Der Pages-Workflow (`pages.yml`) ist vorbereitet und startet manuell, bis GitHub Pages im Repository eingeschaltet ist.
+GitHub Actions prüft jeden Push auf `main` und jeden Pull Request (`.github/workflows/ci.yml`); `pages.yml` veröffentlicht zusätzlich jeden Push auf `main`.
 
 ## Projektstruktur
 

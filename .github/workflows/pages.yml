@@ -1,7 +1,7 @@
 name: GitHub Pages
-# Erst aktivieren, wenn GitHub Pages im Repository eingeschaltet ist (Settings → Pages → GitHub Actions).
-# Dann zusätzlich:  push: { branches: [main] }
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
